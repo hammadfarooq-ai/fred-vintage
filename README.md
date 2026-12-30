@@ -97,4 +97,8 @@ The tests use made-up data and a fake `fetch`. They never contact FRED.
 
 ## License
 
-[MIT](LICENSE). Based on Jaspers' [feed-table template](https://github.com/JaspersAI/terminal/tree/main/docs/templates/feed-table), also MIT.
+[MIT](LICENSE). Copyright (c) 2026 Hammad Farooq.
+
+Parts of this plugin are based on the [feed-table template](https://github.com/JaspersAI/terminal/tree/main/docs/templates/feed-table) of Jaspers Terminal, which is also under the MIT License. The permission notice in [LICENSE](LICENSE) applies to those parts too, with this copyright line:
+
+Copyright (c) 2026 Jaspers Inc.
