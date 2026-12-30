@@ -1,0 +1,10 @@
+CLAUDE.md
+NOTES.md
+.claude/
+node_modules/
+.env*
+.jaspers*
+build/
+*.zip
+*.xls*
+*.csv

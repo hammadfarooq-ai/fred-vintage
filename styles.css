@@ -1,0 +1,92 @@
+/* Based on the styles of Jaspers' feed-table template (MIT). Colors come from the app's theme. */
+.fv {
+  padding: 12px;
+  font-size: 13px;
+}
+.fv h1 {
+  margin: 12px 0 4px;
+  font-size: 15px;
+}
+.fv-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+.fv-box {
+  white-space: nowrap;
+}
+.fv input,
+.fv-box button {
+  padding: 3px 6px;
+  border: 1px solid var(--jaspers-border, #e5e5e5);
+  border-radius: 4px;
+  background: var(--jaspers-background, #fff);
+  color: var(--jaspers-foreground, #171717);
+  font: inherit;
+}
+.fv-box button {
+  margin-left: 4px;
+  cursor: pointer;
+}
+.fv-scroll {
+  overflow: auto;
+}
+.fv-results {
+  max-height: 220px;
+  margin-top: 8px;
+}
+.fv table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.fv th,
+.fv td {
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--jaspers-border, #e5e5e5);
+  text-align: left;
+  vertical-align: top;
+}
+.fv th,
+.fv small {
+  color: var(--jaspers-muted-foreground, #737373);
+  font-weight: 500;
+}
+.fv small {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 400;
+}
+.fv-figure {
+  font-family: var(--jaspers-font-mono, ui-monospace, monospace);
+}
+.fv-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.fv-note {
+  margin: 8px 0;
+  color: var(--jaspers-muted-foreground, #737373);
+}
+.fv-error {
+  color: var(--jaspers-destructive, #dc2626);
+}
+.fv-warning {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid var(--jaspers-destructive, #dc2626);
+  border-radius: 4px;
+}
+.fv-warning p {
+  max-height: 120px;
+  margin: 6px 0 0;
+  overflow: auto;
+  white-space: pre-wrap;
+}
