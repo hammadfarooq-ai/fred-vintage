@@ -64,7 +64,7 @@ The app keeps the key in the system's keychain. The plugin's code never sees it.
 - "Earliest release on record" may not be the first figure ever published. The archive of a series can start later than the series.
 - The title, units and frequency are today's. Older vintages can use other units or another base year, so a difference between columns is not always a revision.
 - It shows about 12 observations, ending at your date.
-- A series with too many vintages, such as many daily series, gives a message and no table.
+- FRED is reported to allow at most 2000 vintage dates in one request. A series with more, such as many daily series, gives a message and no table.
 - It needs an internet connection, and it keeps no copy of the data.
 - The assistant is not given the figures. It is told only the series ID and the date.
 - It has no charts, forecasts or alerts, and it is not investment advice.

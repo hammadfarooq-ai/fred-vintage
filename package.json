@@ -1,6 +1,6 @@
 {
   "name": "fred-vintage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "First version. Shows what an economic figure was on a chosen past day, next to its earliest release on record and today's value.",
   "license": "MIT",

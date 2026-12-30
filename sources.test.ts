@@ -140,7 +140,10 @@ test('a failed request gives a clear message without the address', async () => {
   assert.equal(await at({ status: 429, body: 'https://api.stlouisfed.org' }), messages.tooManyRequests)
   assert.equal(await at({ status: 500, body: 'https://api.stlouisfed.org' }), messages.fredDown)
   assert.equal(await at({ status: 400, body: 'The value for variable api_key is not registered.' }), messages.badKey)
-  assert.equal(await at({ status: 400, body: 'Too many vintage dates.' }), messages.tooManyVintages)
+  // The wording users of the fredapi library reported for daily series (mortada/fredapi pull request 52).
+  const tooMany = 'Bad Request. This exceeds the maximum number of vintage dates allowed (2000).'
+  const refused = { status: 400, body: { error_code: 400, error_message: tooMany } }
+  assert.equal(await at(refused), messages.tooManyVintages)
   assert.equal(await at({ status: 400, body: 'Something else.' }), messages.refused)
 })
 
